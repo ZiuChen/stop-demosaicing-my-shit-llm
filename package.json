@@ -1,0 +1,27 @@
+{
+  "name": "stop-demosaicing-my-shit-llm",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "ready": "vp check && vp run -r test && vp run -r build",
+    "dev": "vp run website#dev",
+    "build": "vp run website#build",
+    "test": "vp run website#test",
+    "prepare": "vp config"
+  },
+  "devDependencies": {
+    "typescript": "5.9.3",
+    "vite-plus": "catalog:"
+  },
+  "devEngines": {
+    "packageManager": {
+      "name": "pnpm",
+      "version": "12.29.0",
+      "onFail": "download"
+    }
+  },
+  "engines": {
+    "node": ">=22.18.0"
+  }
+}
